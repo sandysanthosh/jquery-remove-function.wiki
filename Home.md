@@ -15,3 +15,13 @@
 * boxRandom
 * boxRain
 * boxRainReverse
+
+
+
+* <script>
+* $(.imghover).adipoli({
+*    'startEffect':'overlay';
+*    'hoverEffect':'sliceUp'
+*    });
+* });
+* </script>
