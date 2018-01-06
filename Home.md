@@ -1,5 +1,7 @@
 * Welcome to the jquery-remove-function wiki!
 
+`https://api.jquery.com/queue/`
+
 
 * Hover Effects:
 
